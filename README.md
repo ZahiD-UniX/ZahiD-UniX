@@ -1,78 +1,134 @@
-<h1 align="center">Zahid Bin Ali</h1> <h3 align="center">HR & Admin Professional | Technical Recruiter | HR Operations Specialist</h3> <p align="center"> 📍 Dhaka, Bangladesh &nbsp;|&nbsp; 🟢 Open to Senior HR & Technical Recruitment roles </p> <p align="center"> <a href="https://www.linkedin.com/in/zahid-bin-ali-zs/">LinkedIn</a> &nbsp;•&nbsp; <a href="https://zahidunix.wordpress.com/">Website</a> &nbsp;•&nbsp; <a href="https://illustrious-macaron-14b1a8.netlify.app/">Portfolio</a> &nbsp;•&nbsp; <a href="mailto:zahidbinali@outlook.com">Email</a> </p>
-👨‍💼 About Me
+# Hi, I'm Zahid Bin Ali 👋
 
-HR professional with 3+ years of experience in talent acquisition, payroll management, and HR compliance, with a focus on IT hiring for Bangladesh and U.S.-based roles. I run end-to-end recruitment for Developers, QA, and DevOps positions, and I manage HR, administration, and procurement independently.
+### HR & Admin Professional | Technical Recruiter | HR Operations Specialist
 
-I'm comfortable with HRIS, EDMS, and ERP systems and know the Bangladesh Labour Act 2006 and Bangladesh Labour Rules 2015.
+📍 Dhaka Cantonment, Bangladesh
+📱 +8801712245856 (WhatsApp)
+📧 zahidbinali087@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/zahid-bin-ali-zu)
 
-	
-📍 Based in	Dhaka, Bangladesh
-💼 Currently	Senior Executive, HR & Administration / Technical Recruiter at UpSkill Bangladesh
-🔭 Looking for	Senior HR & Technical Recruitment roles
-🌍 Hiring for	Bangladesh and U.S.-based clients
-🏭 Sectors	IT, advertising, logistics
-📊 Impact Snapshot
-🎤 Interviews Conducted	🛵 Riders Onboarded	👔 Executive & Manager Hires	🏢 Organizations	🏭 Sectors
-650+	300+	200+	4	3
+---
 
-Interviews, rider onboarding, and executive, senior executive and manager-level hires achieved at Gorillamove (Dec 2023 – Oct 2024).
+## 👤 About Me
 
-🎯 What I Do
-	
-🔎 Technical Recruitment	End-to-end hiring: sourcing via LinkedIn and Bdjobs, screening, interview coordination, offers, onboarding
-🌍 Global Talent Acquisition	Defining role requirements and timelines with U.S. clients; building relationships with local partners
-💰 Payroll Management	Monthly payroll processing, including payment calculations for a delivery rider fleet
-⚖️ Compliance & Audits	Statutory compliance, policy implementation, compliance audits, warehouse audits
-🗂️ HR Operations	Attendance, leave management, employee records, HRIS/EDMS administration
-🏢 Admin & Procurement	Office administration, vendor management, and procurement
+HR professional with 3+ years of experience managing end-to-end HR functions and HR operations, including talent acquisition, payroll management, HR compliance, administration, and procurement.
 
-Hiring pipeline: Role intake → Sourcing → Screening → Interviews → Offer → Onboarding
+I specialize in IT hiring for Bangladesh and U.S.-based roles: Developers, QA, and DevOps. I'm skilled in HRIS, EDMS, and ERP systems, with a track record of high-volume hiring and of managing HR, administration, and procurement independently. I have working knowledge of the Bangladesh Labour Act 2006 and Bangladesh Labour Rules 2015.
 
-🧑‍💻 Roles I've Hired
+---
 
-AI/ML Engineers AI Software Developers Full Stack Developers Webflow Developers SEO Executives Video Editors Trainers for Academia AI Visual Roles Delivery Riders
+## ⭐ Key Highlights
 
-🛠️ Skills & Tools
+- Conducted **650+ interviews** and onboarded **300+ delivery riders** plus **20+ executive and senior executive hires** at Gorillamove (May 2023 - Oct 2024)
+- Hired across AI/ML, full stack, Webflow, SEO, video editing, and academic training roles for U.S.-based and local teams at UpSkill Bangladesh
+- Managed payroll, HR operations, administration, and procurement in the IT and logistics sectors
 
-Talent Acquisition End-to-End Recruitment Technical Recruitment Domestic & International Hiring LinkedIn Sourcing Bdjobs Candidate Screening Interview Coordination Onboarding
+---
 
-HR Operations HRBP Attendance Management Leave Management Policy Implementation Employee Records Vendor Management Office Administration Procurement
+## 💼 Professional Experience
 
-Payroll & Compliance Payroll Processing Bangladesh Labour Act 2006 Labour Rules 2015 Compliance Audits Statutory Compliance
+### Senior Executive, HR & Administration / Technical Recruiter
+**UpSkill Bangladesh**, Shahjadpur, Dhaka | Nov 2025 - Present
 
-HR Tech & Systems HRIS / HRMS ERP EDMS SPSS Microsoft Office Google Workspace Windows Linux (Ubuntu, Kali)
+- Run all HR functions and HR operations for Bangladesh operations as the sole HR representative, including attendance, leave management, employee records, and policy implementation
+- Manage end-to-end recruitment for local and U.S.-based technical roles: AI/ML Engineers, AI Software Developers, Full Stack Developers, Webflow Developers, Trainers for UpSkill Academia, Video Editors, SEO Executives, and AI Visual roles
+- Source, screen, and shortlist candidates through LinkedIn, Bdjobs, Shomvob, Nextjob, Monster, Dice, and Facebook; coordinate interviews and manage offers and onboarding
+- Coordinate with U.S. clients and hiring managers to define role requirements and hiring timelines
+- Handle administrative work and procurement for Bangladesh operations
+- Worked on ISO 9001 certification for UpSkill
+- Worked as Student Coordinator, Trainer Coordinator, and Visa Coordinator
+- Worked on H1B, EB2, and EB3 visa management
+- Conduct outbound calling for training enrollment and manage enrollment follow-up to support business growth
+- Build and maintain relationships with U.S. clients and local partners to ensure smooth onboarding and placements
 
-💼 Experience
-<details open> <summary><b>Senior Executive, HR & Administration / Technical Recruiter · UpSkill Bangladesh</b> (Sep 2025 – Present)</summary> <br>
-Sole HR representative managing end-to-end recruitment for local and U.S.-based technical roles
-Hired AI/ML Engineers, AI Software Developers, Full Stack Developers, Webflow Developers, Trainers for Academia, Video Editors, SEO Executives, and AI Visual roles
-Sourced and screened candidates through LinkedIn and Bdjobs; coordinated interviews, offers, and onboarding
-Worked with U.S. clients and hiring managers to define role requirements and hiring timelines
-Ran all Bangladesh HR functions: attendance, leave management, policy implementation
-Handled administration and procurement for Bangladesh operations
-Conducted outbound calling and follow-up for training enrollment
-</details> <details> <summary><b>Executive, Human Resources · Adeffi Limited</b> (Oct 2024 – Sep 2025)</summary> <br>
-Led recruitment and talent management for the advertising sector
-Processed monthly payroll in line with legal and regulatory requirements
-Maintained employee records and HR documentation per Bangladesh labour regulations
-Administered HRIS and EDMS software to improve data accuracy and accessibility
-Handled administration and procurement
-</details> <details> <summary><b>Executive, HR Operations · Gorillamove Limited</b> (Dec 2023 – Oct 2024)</summary> <br>
-Scaled the workforce during rapid growth: 650+ interviews, 300+ delivery riders onboarded, 200+ executive, senior executive and manager-level hires
-Coordinated high-volume interview scheduling and onboarding to support fleet expansion
-Managed payroll and payment calculations for the delivery rider fleet
-Conducted warehouse audits to identify bottlenecks and improve operational efficiency
-Handled administration and procurement
-</details> <details> <summary><b>HR Intern → Junior Executive, HR · Business Automation Ltd</b> (Jan 2023 – Nov 2023)</summary> <br>
-Supported HR in an IT company dealing with high attrition and remote-work policy challenges
-Assisted with recruitment coordination, interview scheduling, and employee documentation
-Streamlined onboarding so new technical hires could integrate into the company culture
-</details>
-🎓 Education
-BBA in Human Resources Management, Southeast University (2019 – 2023)
-HSC (Business Studies), BAF Shaheen College, Chattogram (2018)
-🤝 Let's Connect
+### Executive, Human Resources
+**UpSkill Bangladesh**, Dhaka | Nov 2024 - Nov 2025
 
-I'm always happy to talk about technical hiring, HR operations, and compliance in Bangladesh's IT sector. Hiring a developer, or looking for your next role? Reach out.
+- Supported end-to-end recruitment and HR operations for Bangladesh operations
+- Maintained employee records and HR documentation in line with Bangladesh labour regulations
+- Handled office administration, including office rent and utility bill payments
+- Oversaw building security checks and managed vendors for office operations
+- Handled admin petty cash and processed requisitions
 
-📧 zahidbinali@outlook.com 🔗 LinkedIn · 🌐 Website · 💻 Portfolio
+### Executive, HR Operations
+**Gorillamove Limited**, Dhaka | May 2023 - Oct 2024
+
+- Executed recruitment strategies to scale the workforce during rapid growth: conducted 650+ interviews and onboarded 300+ delivery riders and 20+ executive and senior executive hires, including technical roles
+- Coordinated high-volume interview scheduling and onboarding for delivery riders to support rapid fleet expansion
+- Managed payroll and payment calculations for the delivery rider fleet, ensuring accurate and timely payments
+- Handled administrative work and procurement for the organization
+- Worked on commercial operations, including pricing and FMCG goods
+- Conducted warehouse audits to identify bottlenecks and improve operational efficiency
+- Monitored dispatch and picking operations and carried out quality control (QC) checks
+
+### Intern, Human Resources
+**Business Automation Ltd**, Kawran Bazar, Dhaka | Jan 2023 - Apr 2023
+
+- Supported HR in an IT company facing high attrition and remote work policy challenges
+- Assisted with recruitment coordination, interview scheduling, and employee documentation
+- Streamlined onboarding to help new technical hires integrate into the company culture
+
+---
+
+## 🛠️ Core Skills
+
+**Talent Acquisition**
+End-to-End Recruitment · Technical Recruitment · Domestic and International Hiring · Sourcing (LinkedIn, Bdjobs, Shomvob, Nextjob, Monster, Dice, Facebook) · Candidate Screening · Interview Coordination · Onboarding
+
+**HR Operations**
+HR Business Partnering (HRBP) · Attendance Management · Leave Management · Policy Implementation · Employee Records · Vendor Management · Office Administration · Procurement · Rent and Utility Bill Payments · Building Security Checks · Petty Cash Handling · Requisition Management
+
+**Coordination and Visa Management**
+Student Coordination · Trainer Coordination · Visa Coordination · H1B, EB2, and EB3 Visa Management · ISO 9001
+
+**Commercial and Warehouse Operations**
+Pricing · FMCG Goods · Warehouse Audit · Dispatch and Picking Monitoring · Quality Control (QC) Checking
+
+**Payroll and Compliance**
+Payroll Processing · Bangladesh Labour Act 2006 · Compliance Audits · Statutory Compliance
+
+**HR Technology and Analytics**
+HRIS · HRMS · ERP · EDMS · SPSS · Microsoft Office · Google Workspace · Data-Driven Decision Making
+
+**Systems and Technical Skills**
+Windows · Linux (Ubuntu, Kali Linux) · Enterprise HR and ERP Platforms · AI Prompt Engineering · Basic Electronics Troubleshooting and Repair
+
+---
+
+## 🎓 Education
+
+**Bachelor of Business Administration (BBA), Human Resources Management**
+Southeast University | 2019 - 2023
+Major in HRM. Courses: International Human Resource Management, Training and Development, Compensation and Benefits, Industrial Relations, HR Strategy, and Human Resource Planning. Completed practical projects and internships.
+
+**Higher Secondary Certificate (HSC), Business Studies**
+BAF Shaheen College, Chattogram | 2018
+
+**Secondary School Certificate (SSC), Business Studies**
+BAF Shaheen College, Chattogram | 2016
+
+---
+
+## 📜 Certifications
+
+**IT Recruitment Certification**, UpSkill Academia
+- Basic technical screening of candidates
+- GitHub repository review
+- Portfolio check and project overview
+
+**Networking and Cyber Security Certification**, UpSkill Academia
+- Networking (Advanced level): Troubleshooting, DHCP, Server Monitoring, Firewall Security, DNS, IP Addressing and Subnetting, TCP/IP, LAN/WAN
+- Cyber Security (Basic to mid-level): Network Monitoring, IP Class Identification, VLAN, Kali Linux, Virtual Machine (VM) Operation, OWASP
+
+**Basic Electronics Certification**
+- Troubleshooting and repair of non-working electronic devices
+
+**AI Prompt Engineering Course**, UpSkill
+
+---
+
+## 📫 Let's Connect
+
+- 📧 Email: [zahidbinali087@gmail.com](mailto:zahidbinali087@gmail.com)
+- 💬 WhatsApp: +8801712245856
+- 🔗 LinkedIn: [linkedin.com/in/zahid-bin-ali-zu](https://linkedin.com/in/zahid-bin-ali-zu)
